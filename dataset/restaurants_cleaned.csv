@@ -1,0 +1,101 @@
+restaurant_id,restaurant_name,city,area,cuisine,avg_prep_time_min,restaurant_rating,is_active
+R0001,Dosa Junction,Hyderabad,Madhapur,Pizza,17,4.2,Yes
+R0002,Dosa Junction,Hyderabad,Nallagandla,South Indian,28,3.9,Yes
+R0003,Deccan Spice,Hyderabad,Kondapur,Chinese,17,4.3,Yes
+R0004,Deccan Spice,Hyderabad,Nallagandla,Chinese,32,4.7,Yes
+R0005,Spice Route,Hyderabad,Kompally,Chinese,24,3.9,Yes
+R0006,Deccan Spice,Hyderabad,Ameerpet,Cafe,20,3.9,Yes
+R0007,The Burger Lab,Hyderabad,Manikonda,South Indian,12,4.7,Yes
+R0008,Nawabi Zaika,Hyderabad,Begumpet,Healthy,18,4.3,Yes
+R0009,Coastal Flavours,Hyderabad,Nallagandla,South Indian,22,3.8,Yes
+R0010,Chai & Crumbs,Hyderabad,Begumpet,Healthy,16,4.2,Yes
+R0011,Charminar Biryani House,Hyderabad,Jubilee Hills,Pizza,12,3.8,Yes
+R0012,Dosa Junction,Hyderabad,Dilsukhnagar,Pizza,24,3.8,Yes
+R0013,Nawabi Zaika,Hyderabad,Ameerpet,Burger,21,4.1,Yes
+R0014,Hyderabad Dum House,Hyderabad,Kondapur,Healthy,30,3.1,Yes
+R0015,Curry Leaf Kitchen,Hyderabad,Ameerpet,Desserts,22,3.2,Yes
+R0016,Spice Route,Hyderabad,Jubilee Hills,Burger,34,3.7,Yes
+R0017,Curry Leaf Kitchen,Hyderabad,Gachibowli,Burger,22,3.5,Yes
+R0018,The Burger Lab,Hyderabad,Manikonda,Chinese,30,4.1,Yes
+R0019,Coastal Flavours,Hyderabad,Miyapur,Pizza,14,3.6,Yes
+R0020,Spice Route,Hyderabad,Nallagandla,Pizza,33,3.4,Yes
+R0021,Royal Andhra Meals 21,Hyderabad,Dilsukhnagar,Burger,17,4.7,No
+R0022,Wok Express 22,Hyderabad,Tolichowki,Desserts,12,3.9,Yes
+R0023,Dosa Junction 23,Hyderabad,Miyapur,Biryani,35,4,Yes
+R0024,Noodle Theory 24,Hyderabad,Kondapur,Cafe,22,3.4,Yes
+R0025,Coastal Flavours 25,Hyderabad,Tolichowki,Pizza,27,3.8,Yes
+R0026,Deccan Spice 26,Hyderabad,Kukatpally,Fast Food,34,4,Yes
+R0027,Grill Street 27,Hyderabad,Kukatpally,Pizza,23,3.5,Yes
+R0028,Deccan Spice 28,Hyderabad,Hitech City,Fast Food,34,4.2,Yes
+R0029,Dosa Junction 29,Hyderabad,Secunderabad,Fast Food,29,3.7,Yes
+R0030,Nawabi Zaika 30,Hyderabad,Ameerpet,Fast Food,34,3.9,Yes
+R0031,Deccan Spice 31,Hyderabad,Manikonda,Desserts,10,3.7,Yes
+R0032,Nawabi Zaika 32,Hyderabad,Secunderabad,Chinese,11,4.8,Yes
+R0033,Royal Andhra Meals 33,Hyderabad,Kondapur,South Indian,33,4,Yes
+R0034,Urban Tiffins 34,Hyderabad,Nallagandla,Biryani,14,3.5,Yes
+R0035,Spice Route 35,Hyderabad,Ameerpet,Pizza,26,4.4,Yes
+R0036,Sweet Truth Kitchen 36,Hyderabad,Banjara Hills,Fast Food,34,3.5,Yes
+R0037,The Burger Lab 37,Hyderabad,Secunderabad,Cafe,31,4.1,Yes
+R0038,Coastal Flavours 38,Hyderabad,Tolichowki,Desserts,13,3.1,Yes
+R0039,Urban Tiffins 39,Hyderabad,Manikonda,North Indian,28,3.4,Yes
+R0040,Royal Andhra Meals 40,Hyderabad,Jubilee Hills,North Indian,12,4.1,Yes
+R0041,Charminar Biryani House 41,Hyderabad,Jubilee Hills,South Indian,11,4.3,Yes
+R0042,Urban Tiffins 42,Hyderabad,Tolichowki,Chinese,18,4.1,Yes
+R0043,The Burger Lab 43,Hyderabad,Nallagandla,Biryani,33,3.9,No
+R0044,Royal Andhra Meals 44,Hyderabad,Mehdipatnam,Chinese,35,3.9,Yes
+R0045,Sweet Truth Kitchen 45,Hyderabad,Banjara Hills,South Indian,13,3.3,Yes
+R0046,Nawabi Zaika 46,Hyderabad,Kompally,Cafe,24,3.7,Yes
+R0047,Charminar Biryani House 47,Hyderabad,Kukatpally,North Indian,22,3.8,Yes
+R0048,Dosa Junction 48,Hyderabad,Jubilee Hills,Chinese,16,4.5,Yes
+R0049,Wok Express 49,Hyderabad,Kompally,Biryani,18,4.2,Yes
+R0050,Urban Tiffins 50,Hyderabad,LB Nagar,Fast Food,13,3.2,Yes
+R0051,Spice Route 51,Hyderabad,Madhapur,South Indian,34,4.1,Yes
+R0052,Pizza District 52,Hyderabad,Kompally,Desserts,25,3.8,Yes
+R0053,Green Bowl 53,Hyderabad,Gachibowli,Biryani,22,3.7,Yes
+R0054,Green Bowl 54,Hyderabad,Hitech City,Desserts,19,4.3,Yes
+R0055,Spice Route 55,Hyderabad,Mehdipatnam,Biryani,16,4.5,Yes
+R0056,Charminar Biryani House 56,Hyderabad,Nallagandla,North Indian,33,4.4,Yes
+R0057,Charminar Biryani House 57,Hyderabad,Mehdipatnam,Fast Food,26,3.6,Yes
+R0058,The Food Court 58,Hyderabad,Kondapur,Biryani,12,3.9,Yes
+R0059,Curry Leaf Kitchen 59,Hyderabad,Dilsukhnagar,South Indian,28,4.1,Yes
+R0060,Noodle Theory 60,Hyderabad,Gachibowli,Healthy,12,4.4,Yes
+R0061,Royal Andhra Meals 61,Hyderabad,Tolichowki,Burger,18,3.8,Yes
+R0062,Grill Street 62,Hyderabad,Jubilee Hills,,22,3.9,Yes
+R0063,Chai & Crumbs 63,Hyderabad,LB Nagar,Burger,34,3.5,No
+R0064,Deccan Spice 64,Hyderabad,LB Nagar,Healthy,28,3.5,No
+R0065,Urban Tiffins 65,Hyderabad,Nallagandla,Chinese,26,4.4,Yes
+R0066,Nawabi Zaika 66,Hyderabad,Kondapur,Chinese,21,4.6,Yes
+R0067,Coastal Flavours 67,Hyderabad,Nallagandla,Pizza,29,4,No
+R0068,The Food Court 68,Hyderabad,Madhapur,Fast Food,19,4.5,No
+R0069,Dosa Junction 69,Hyderabad,Miyapur,Pizza,13,4.2,Yes
+R0070,Spice Route 70,Hyderabad,Miyapur,Pizza,19,3.7,Yes
+R0071,Grill Street 71,Hyderabad,Banjara Hills,Pizza,26,4.2,Yes
+R0072,Charminar Biryani House 72,Hyderabad,Kondapur,Cafe,18,4.7,Yes
+R0073,Grill Street 73,Hyderabad,Miyapur,Pizza,15,4,Yes
+R0074,Spice Route 74,Hyderabad,Kompally,Fast Food,10,4.7,Yes
+R0075,Wok Express 75,Hyderabad,Nallagandla,North Indian,21,2.8,Yes
+R0076,Wok Express 76,Hyderabad,Kompally,Biryani,11,4.4,Yes
+R0077,Charminar Biryani House 77,Hyderabad,Begumpet,Chinese,31,4,Yes
+R0078,Dosa Junction 78,Hyderabad,Begumpet,Fast Food,23,3.9,No
+R0079,Wok Express 79,Hyderabad,Jubilee Hills,Biryani,35,4,Yes
+R0080,Sweet Truth Kitchen 80,Hyderabad,Madhapur,Biryani,33,3.1,Yes
+R0081,Sweet Truth Kitchen 81,Hyderabad,Jubilee Hills,Pizza,15,3.9,Yes
+R0082,Dosa Junction 82,Hyderabad,Dilsukhnagar,North Indian,25,4.2,Yes
+R0083,Coastal Flavours 83,Hyderabad,Begumpet,Pizza,35,4.7,Yes
+R0084,Curry Leaf Kitchen 84,Hyderabad,Madhapur,Chinese,22,3.8,Yes
+R0085,Urban Tiffins 85,Hyderabad,Hitech City,Burger,30,3.6,Yes
+R0086,Spice Route 86,Hyderabad,Manikonda,North Indian,13,3.8,Yes
+R0087,Hyderabad Dum House 87,Hyderabad,Ameerpet,Healthy,18,4.4,Yes
+R0088,Noodle Theory 88,Hyderabad,Kompally,Burger,33,4.1,Yes
+R0089,Sweet Truth Kitchen 89,Hyderabad,Tolichowki,South Indian,22,3.8,Yes
+R0090,The Burger Lab 90,Hyderabad,Hitech City,North Indian,32,4.2,Yes
+R0091,The Food Court 91,Hyderabad,Nallagandla,Chinese,21,4,Yes
+R0092,Grill Street 92,Hyderabad,Manikonda,South Indian,33,4.4,Yes
+R0093,The Food Court 93,Hyderabad,Secunderabad,Cafe,20,3.7,Yes
+R0094,Chai & Crumbs 94,Hyderabad,Nallagandla,Biryani,16,3.9,Yes
+R0095,Green Bowl 95,Hyderabad,Ameerpet,Healthy,28,3.8,Yes
+R0096,Spice Route 96,Hyderabad,Madhapur,Pizza,19,3.3,Yes
+R0097,Royal Andhra Meals 97,Hyderabad,Manikonda,Desserts,24,4.1,Yes
+R0098,The Burger Lab 98,Hyderabad,Tolichowki,Desserts,35,4.1,Yes
+R0099,Pizza District 99,Hyderabad,Kondapur,Pizza,26,4,Yes
+R0100,Noodle Theory 100,Hyderabad,Manikonda,South Indian,34,3.9,Yes

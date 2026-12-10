@@ -1,0 +1,501 @@
+menu_item_id,restaurant_id,item_name,category,unit_price_inr,is_vegetarian
+M00001,R0089,Pesarattu,South Indian,119,No
+M00002,R0089,Idli Sambar,South Indian,399,Yes
+M00003,R0069,Paneer Pizza,Pizza,119,No
+M00004,R0046,Cappuccino,Cafe,169,No
+M00005,R0005,Hakka Noodles,Chinese,299,No
+M00006,R0066,Hakka Noodles,Chinese,219,No
+M00007,R0070,Margherita Pizza,Pizza,449,Yes
+M00008,R0042,Spring Rolls,Chinese,199,No
+M00009,R0092,Meals,South Indian,399,No
+M00010,R0032,Hakka Noodles,Chinese,249,Yes
+M00011,R0083,Garlic Bread,Pizza,279,Yes
+M00012,R0007,Pesarattu,South Indian,99,Yes
+M00013,R0002,Pesarattu,South Indian,219,No
+M00014,R0016,Veg Burger,Burger,99,Yes
+M00015,R0078,Veg Wrap,Fast Food,149,Yes
+M00016,R0070,Margherita Pizza,Pizza,399,Yes
+M00017,R0076,Paneer Biryani,Biryani,249,Yes
+M00018,R0099,Margherita Pizza,Pizza,169,No
+M00019,R0070,Garlic Bread,Pizza,399,No
+M00020,R0081,Margherita Pizza,Pizza,399,No
+M00021,R0069,Margherita Pizza,Pizza,149,No
+M00022,R0042,Fried Rice,Chinese,349,No
+M00023,R0012,Garlic Bread,Pizza,199,No
+M00024,R0091,Fried Rice,Chinese,169,Yes
+M00025,R0044,Spring Rolls,Chinese,149,Yes
+M00026,R0008,Grilled Salad,Healthy,349,No
+M00027,R0039,Dal Tadka,North Indian,99,Yes
+M00028,R0098,Ice Cream,Desserts,279,Yes
+M00029,R0065,Spring Rolls,Chinese,99,Yes
+M00030,R0006,Cold Coffee,Cafe,349,Yes
+M00031,R0070,Paneer Pizza,Pizza,169,Yes
+M00032,R0012,Farmhouse Pizza,Pizza,399,Yes
+M00033,R0050,Momos,Fast Food,119,Yes
+M00034,R0043,Veg Biryani,Biryani,299,No
+M00035,R0072,Cold Coffee,Cafe,219,Yes
+M00036,R0052,Gulab Jamun,Desserts,149,Yes
+M00037,R0015,Ice Cream, Fast Food ,99,No
+M00038,R0059,Idli Sambar,South Indian,149,Yes
+M00039,R0041,Idli Sambar,South Indian,349,No
+M00040,R0087,Quinoa Bowl,Healthy,279,No
+M00041,R0035,Paneer Pizza,Pizza,449,No
+M00042,R0038,Ice Cream,Desserts,449,Yes
+M00043,R0069,Farmhouse Pizza,Pizza,399,Yes
+M00044,R0011,Garlic Bread,Pizza,499,Yes
+M00045,R0038,Ice Cream,,449,Yes
+M00046,R0080,Veg Biryani,Biryani,449,Yes
+M00047,R0074,French Fries,Fast Food,249,No
+M00048,R0050,Momos,Fast Food,149,No
+M00049,R0024,Sandwich,Cafe,219,No
+M00050,R0001,Paneer Pizza,Pizza,169,Yes
+M00051,R0018,Spring Rolls,Chinese,119,No
+M00052,R0003,Fried Rice,Chinese,219,No
+M00053,R0072,Cappuccino,Cafe,99,Yes
+M00054,R0050,Momos,Fast Food,99,No
+M00055,R0007,Meals,South Indian,169,Yes
+M00056,R0051,Meals,South Indian,169,No
+M00057,R0002,Pesarattu,South Indian,99,Yes
+M00058,R0094,Chicken Biryani,Biryani,399,No
+M00059,R0035,Margherita Pizza,Pizza,349,Yes
+M00060,R0002,Idli Sambar,South Indian,349,Yes
+M00061,R0076,Chicken Biryani,Biryani,149,Yes
+M00062,R0095,Grilled Salad,Healthy,399,Yes
+M00063,R0019,Paneer Pizza,Pizza,149,Yes
+M00064,R0078,French Fries,Fast Food,219,Yes
+M00065,R0089,Idli Sambar,South Indian,499,No
+M00066,R0097,Cheesecake,Desserts,349,No
+M00067,R0090,Dal Tadka,North Indian,169,Yes
+M00068,R0074,Veg Wrap,Fast Food,249,Yes
+M00069,R0007,Meals,South Indian,99,Yes
+M00070,R0060,Protein Bowl,Healthy,279,No
+M00071,R0085,Veg Burger,Burger,199,No
+M00072,R0081,Farmhouse Pizza,Pizza,99,No
+M00073,R0037,Pasta,Cafe,449,No
+M00074,R0043,Mutton Biryani,Biryani,299,Yes
+M00075,R0016,Classic Burger,Burger,399,Yes
+M00076,R0092,Meals,South Indian,219,No
+M00077,R0068,Veg Wrap,Fast Food,199,No
+M00078,R0098,Cheesecake,Desserts,249,No
+M00079,R0021,Chicken Burger,Burger,349,No
+M00080,R0020,Margherita Pizza,Pizza,279,No
+M00081,R0007,Pesarattu,South Indian,449,No
+M00082,R0049,Chicken Biryani,Biryani,169,No
+M00083,R0014,Fruit Bowl,Healthy,149,No
+M00084,R0070,Garlic Bread,Pizza,99,No
+M00085,R0002,Pesarattu,South Indian,279,Yes
+M00086,R0097,Ice Cream,Desserts,249,Yes
+M00087,R0017,Chicken Burger,Burger,219,Yes
+M00088,R0047,Dal Tadka,North Indian,99,Yes
+M00089,R0048,Fried Rice,Chinese,399,Yes
+M00090,R0009,Meals,South Indian,169,Yes
+M00091,R0055,Paneer Biryani,Biryani,499,Yes
+M00092,R0041,Meals,South Indian,99,No
+M00093,R0068,Momos,Fast Food,349,Yes
+M00094,R0048,Fried Rice,Chinese,149,No
+M00095,R0039,Paneer Butter Masala,North Indian,169,Yes
+M00096,R0076,Veg Biryani,Biryani,199,No
+M00097,R0073,Paneer Pizza,Pizza,99,No
+M00098,R0034,Veg Biryani,Biryani,169,Yes
+M00099,R0088,Veg Burger,Burger,449,No
+M00100,R0075,Paneer Butter Masala,North Indian,219,No
+M00101,R0016,Classic Burger,Burger,499,No
+M00102,R0056,Dal Tadka,North Indian,449,No
+M00103,R0075,Butter Naan,North Indian,249,No
+M00104,R0050,Chicken Roll,Fast Food,299,Yes
+M00105,R0025,Paneer Pizza,Pizza,449,No
+M00106,R0034,Paneer Biryani,Biryani,249,Yes
+M00107,R0048,Spring Rolls,Chinese,99,Yes
+M00108,R0032,Spring Rolls,Chinese,279,Yes
+M00109,R0070,Paneer Pizza,Pizza,169,Yes
+M00110,R0083,Margherita Pizza,Pizza,349,Yes
+M00111,R0021,Classic Burger,Burger,349,No
+M00112,R0056,Chicken Curry,North Indian,169,Yes
+M00113,R0025,Farmhouse Pizza,Pizza,449,No
+M00114,R0028,Veg Wrap,Fast Food,169,No
+M00115,R0038,Cheesecake,Desserts,99,Yes
+M00116,R0072,Sandwich,Cafe,219,Yes
+M00117,R0098,Gulab Jamun,Desserts,249,No
+M00118,R0049,Mutton Biryani,Biryani,199,Yes
+M00119,R0057,Momos,Fast Food,169,Yes
+M00120,R0029,French Fries,Fast Food,399,Yes
+M00121,R0006,Sandwich,Cafe,169,Yes
+M00122,R0003,Hakka Noodles,Chinese,199,Yes
+M00123,R0009,Meals,South Indian,349,Yes
+M00124,R0030,Veg Wrap,Fast Food,299,No
+M00125,R0038,Gulab Jamun,Desserts,169,No
+M00126,R0064,Quinoa Bowl,Healthy,349,Yes
+M00127,R0078,Chicken Roll,Fast Food,499,No
+M00128,R0043,Veg Biryani,Biryani,119,No
+M00129,R0035,Paneer Pizza,Pizza,149,No
+M00130,R0008,Fruit Bowl,Healthy,219,No
+M00131,R0073,Margherita Pizza,Pizza,169,Yes
+M00132,R0016,Classic Burger,Burger,99,No
+M00133,R0037,Sandwich,Cafe,169,Yes
+M00134,R0024,Cappuccino,Cafe,399,Yes
+M00135,R0017,Loaded Fries,Burger,279,No
+M00136,R0060,Grilled Salad,Healthy,169,Yes
+M00137,R0054,Chocolate Brownie,Desserts,249,No
+M00138,R0039,Chicken Curry,North Indian,99,No
+M00139,R0001,Farmhouse Pizza,Pizza,299,No
+M00140,R0007,Idli Sambar,South Indian,249,Yes
+M00141,R0043,Veg Biryani,Biryani,149,No
+M00142,R0018,Manchurian,Chinese,119,Yes
+M00143,R0082,Chicken Curry,North Indian,499,No
+M00144,R0094,Chicken Biryani,Biryani,149,No
+M00145,R0035,Margherita Pizza,Pizza,399,No
+M00146,R0061,Veg Burger,Burger,299,Yes
+M00147,R0055,Paneer Biryani,Biryani,249,Yes
+M00148,R0048,Hakka Noodles,Chinese,249,Yes
+M00149,R0002,Masala Dosa,South Indian,169,No
+M00150,R0025,Paneer Pizza,Pizza,399,No
+M00151,R0034,Paneer Biryani,Biryani,449,Yes
+M00152,R0037,Cappuccino,,199,No
+M00153,R0077,Spring Rolls,Chinese,399,Yes
+M00154,R0014,Grilled Salad,Healthy,349,No
+M00155,R0096,Paneer Pizza,Pizza,349,Yes
+M00156,R0033,Meals,South Indian,99,No
+M00157,R0041,Masala Dosa,South Indian,199,Yes
+M00158,R0019,Garlic Bread,Pizza,499,No
+M00159,R0038,Gulab Jamun,Desserts,149,Yes
+M00160,R0096,Farmhouse Pizza,Pizza,349,No
+M00161,R0049,Chicken Biryani,Biryani,149,Yes
+M00162,R0021,Classic Burger,Burger,399,Yes
+M00163,R0043,Veg Biryani,Biryani,299,No
+M00164,R0030,French Fries,Fast Food,99,Yes
+M00165,R0090,Paneer Butter Masala,North Indian,149,No
+M00166,R0056,Butter Naan,North Indian,149,Yes
+M00167,R0076,Veg Biryani,Biryani,279,No
+M00168,R0023,Mutton Biryani,Biryani,219,No
+M00169,R0092,Meals,South Indian,449,No
+M00170,R0009,Idli Sambar,South Indian,149,Yes
+M00171,R0058,Paneer Biryani,Biryani,99,No
+M00172,R0085,Veg Burger,Burger,119,No
+M00173,R0067,Margherita Pizza,Pizza,249,Yes
+M00174,R0094,Mutton Biryani,Biryani,449,No
+M00175,R0074,French Fries,Fast Food,249,No
+M00176,R0060,Protein Bowl,Healthy,249,Yes
+M00177,R0097,Cheesecake,Desserts,299,No
+M00178,R0088,Loaded Fries,Burger,349,No
+M00179,R0073,Garlic Bread,Pizza,169,Yes
+M00180,R0001,Garlic Bread,Pizza,149,Yes
+M00181,R0051,Masala Dosa,South Indian,99,Yes
+M00182,R0074,Veg Wrap,Fast Food,249,Yes
+M00183,R0050,Momos,Fast Food,149,Yes
+M00184,R0013,Loaded Fries,Burger,219,No
+M00185,R0041,Meals,South Indian,399,No
+M00186,R0036,French Fries,Fast Food,279,No
+M00187,R0042,Manchurian,Chinese,499,No
+M00188,R0064,Protein Bowl,Healthy,119,Yes
+M00189,R0033,Meals,South Indian,249,No
+M00190,R0001,Margherita Pizza,Pizza,99,No
+M00191,R0068,Momos,Fast Food,219,No
+M00192,R0068,Veg Wrap,Fast Food,199,Yes
+M00193,R0046,Cold Coffee,Cafe,249,No
+M00194,R0046,Pasta,Cafe,219,Yes
+M00195,R0020,Farmhouse Pizza,Pizza,199,No
+M00196,R0034,Chicken Biryani,Biryani,499,No
+M00197,R0038,Chocolate Brownie,Desserts,149,Yes
+M00198,R0026,Momos,Fast Food,299,No
+M00199,R0003,Fried Rice,Chinese,219,No
+M00200,R0006,Cold Coffee,Cafe,279,Yes
+M00201,R0032,Spring Rolls,Chinese,169,Yes
+M00202,R0080,Veg Biryani,Biryani,499,No
+M00203,R0020,Farmhouse Pizza,Pizza,299,No
+M00204,R0008,Grilled Salad,Healthy,99,No
+M00205,R0094,Chicken Biryani,Biryani,299,Yes
+M00206,R0004,Manchurian,Chinese,449,Yes
+M00207,R0028,French Fries,Fast Food,399,Yes
+M00208,R0075,Chicken Curry,North Indian,399,Yes
+M00209,R0078,Momos,Fast Food,349,No
+M00210,R0074,Momos,Fast Food,149,No
+M00211,R0044,Fried Rice,Chinese,299,No
+M00212,R0015,Gulab Jamun,Desserts,219,No
+M00213,R0079,Veg Biryani,Biryani,299,Yes
+M00214,R0039,Dal Tadka,North Indian,99,No
+M00215,R0027,Paneer Pizza,Pizza,499,No
+M00216,R0097,Ice Cream,Desserts,199,Yes
+M00217,R0074,French Fries,Fast Food,279,Yes
+M00218,R0074,French Fries,Fast Food,399,Yes
+M00219,R0044,Hakka Noodles,Chinese,149,No
+M00220,R0001,Farmhouse Pizza,Pizza,449,No
+M00221,R0035,Farmhouse Pizza,Pizza,399,Yes
+M00222,R0030,Chicken Roll,Fast Food,219,Yes
+M00223,R0043,Veg Biryani,Biryani,349,Yes
+M00224,R0060,Grilled Salad,Healthy,199,Yes
+M00225,R0006,Sandwich,Cafe,119,No
+M00226,R0086,Chicken Curry,North Indian,279,No
+M00227,R0069,Garlic Bread,Pizza,279,No
+M00228,R0079,Veg Biryani,Biryani,119,No
+M00229,R0009,Meals,South Indian,449,No
+M00230,R0088,Chicken Burger,Burger,169,Yes
+M00231,R0065,Fried Rice,Chinese,349,No
+M00232,R0083,Garlic Bread,Pizza,449,No
+M00233,R0014,Fruit Bowl,Healthy,149,Yes
+M00234,R0083,Farmhouse Pizza,Pizza,149,No
+M00235,R0004,Manchurian,Chinese,449,No
+M00236,R0092,Pesarattu,South Indian,149,No
+M00237,R0054,Ice Cream,Desserts,199,Yes
+M00238,R0013,Loaded Fries,Burger,169,Yes
+M00239,R0050,Momos,Fast Food,149,Yes
+M00240,R0085,Classic Burger,Burger,219,Yes
+M00241,R0068,Chicken Roll,Fast Food,279,Yes
+M00242,R0038,Gulab Jamun,Desserts,249,No
+M00243,R0044,Manchurian,Chinese,249,Yes
+M00244,R0054,Gulab Jamun,Desserts,169,Yes
+M00245,R0059,Idli Sambar,South Indian,169,No
+M00246,R0016,Loaded Fries,Burger,349,Yes
+M00247,R0020,Farmhouse Pizza,Pizza,169,No
+M00248,R0087,Quinoa Bowl,Healthy,99,No
+M00249,R0041,Pesarattu,South Indian,499,No
+M00250,R0008,Protein Bowl,Healthy,499,No
+M00251,R0058,Veg Biryani,Biryani,449,No
+M00252,R0010,Fruit Bowl,Healthy,249,No
+M00253,R0041,Pesarattu,South Indian,169,Yes
+M00254,R0070,Margherita Pizza,Pizza,279,Yes
+M00255,R0060,Quinoa Bowl,Healthy,219,Yes
+M00256,R0042,Spring Rolls,Chinese,349,Yes
+M00257,R0072,Pasta,Cafe,219,No
+M00258,R0022,Ice Cream,Desserts,299,Yes
+M00259,R0065,Manchurian,Chinese,299,No
+M00260,R0053,Mutton Biryani,Biryani,299,Yes
+M00261,R0020,Margherita Pizza,Pizza,399,No
+M00262,R0052,Chocolate Brownie,Desserts,149,Yes
+M00263,R0076,Paneer Biryani,Biryani,399,Yes
+M00264,R0024,Cold Coffee,Cafe,399,Yes
+M00265,R0081,Paneer Pizza,Pizza,449,Yes
+M00266,R0071,Margherita Pizza,Pizza,149,No
+M00267,R0084,Hakka Noodles,Chinese,299,Yes
+M00268,R0004,Spring Rolls,Chinese,99,No
+M00269,R0050,Chicken Roll,Fast Food,119,Yes
+M00270,R0059,Idli Sambar,South Indian,169,No
+M00271,R0100,Idli Sambar,South Indian,349,Yes
+M00272,R0050,Veg Wrap,Fast Food,169,No
+M00273,R0091,Spring Rolls,Chinese,399,No
+M00274,R0078,Momos,Fast Food,99,Yes
+M00275,R0092,Pesarattu,South Indian,99,No
+M00276,R0063,Veg Burger,Burger,279,No
+M00277,R0067,Farmhouse Pizza,Pizza,169,No
+M00278,R0046,Cappuccino,Cafe,99,No
+M00279,R0057,Veg Wrap,Fast Food,449,Yes
+M00280,R0099,Farmhouse Pizza,Pizza,499,Yes
+M00281,R0013,Veg Burger,Burger,219,No
+M00282,R0081,Margherita Pizza,Pizza,399,No
+M00283,R0057,Chicken Roll,Fast Food,219,Yes
+M00284,R0083,Margherita Pizza,Pizza,299,No
+M00285,R0080,Mutton Biryani,Biryani,299,No
+M00286,R0091,Manchurian,Chinese,199,Yes
+M00287,R0040,Dal Tadka,North Indian,299,Yes
+M00288,R0014,Quinoa Bowl,Healthy,199,Yes
+M00289,R0040,Chicken Curry,North Indian,99,Yes
+M00290,R0097,Gulab Jamun,Desserts,169,No
+M00291,R0007,Idli Sambar,South Indian,249,No
+M00292,R0015,Cheesecake,Desserts,399,No
+M00293,R0100,Masala Dosa,South Indian,449,Yes
+M00294,R0075,Chicken Curry,North Indian,279,No
+M00295,R0069,Margherita Pizza,Pizza,149,Yes
+M00296,R0082,Dal Tadka,North Indian,499,No
+M00297,R0046,Cappuccino,Cafe,299,No
+M00298,R0034,Paneer Biryani,Biryani,279,No
+M00299,R0004,Fried Rice,Chinese,499,No
+M00300,R0093,Cappuccino,Cafe,199,Yes
+M00301,R0009,Meals,South Indian,169,Yes
+M00302,R0079,Veg Biryani,Biryani,279,Yes
+M00303,R0098,Ice Cream,Desserts,299,Yes
+M00304,R0016,Veg Burger,Burger,349,No
+M00305,R0047,Chicken Curry,North Indian,449,Yes
+M00306,R0077,Fried Rice,Chinese,399,No
+M00307,R0030,Chicken Roll,Fast Food,299,No
+M00308,R0072,Sandwich,Cafe,449,Yes
+M00309,R0018,Hakka Noodles,Chinese,219,No
+M00310,R0091,Manchurian,Chinese,399,Yes
+M00311,R0030,Veg Wrap,Fast Food,149,No
+M00312,R0012,Garlic Bread,Pizza,449,No
+M00313,R0009,Pesarattu,South Indian,399,No
+M00314,R0069,Farmhouse Pizza,Pizza,349,No
+M00315,R0050,Chicken Roll,Fast Food,279,Yes
+M00316,R0039,Dal Tadka,North Indian,499,No
+M00317,R0061,Veg Burger,Burger,249,Yes
+M00318,R0094,Chicken Biryani,Biryani,219,No
+M00319,R0070,Paneer Pizza,Pizza,399,Yes
+M00320,R0081,Garlic Bread,Pizza,199,Yes
+M00321,R0055,Chicken Biryani,Biryani,279,Yes
+M00322,R0044,Hakka Noodles,Chinese,149,Yes
+M00323,R0010,Quinoa Bowl,Healthy,249,Yes
+M00324,R0083,Paneer Pizza,Pizza,119,Yes
+M00325,R0098,Cheesecake,Desserts,199,No
+M00326,R0050,Chicken Roll,Fast Food,449,No
+M00327,R0072,Sandwich,Cafe,449,No
+M00328,R0058,Veg Biryani,Biryani,99,Yes
+M00329,R0076,Mutton Biryani,Biryani,299,No
+M00330,R0037,Sandwich,Cafe,169,Yes
+M00331,R0020,Garlic Bread,Pizza,399,No
+M00332,R0096,Margherita Pizza,Pizza,349,No
+M00333,R0091,Fried Rice,Chinese,119,Yes
+M00334,R0054,Ice Cream,Desserts,279,No
+M00335,R0016,Loaded Fries,Burger,249,No
+M00336,R0056,Paneer Butter Masala,North Indian,99,Yes
+M00337,R0041,Meals,South Indian,169,No
+M00338,R0023,Chicken Biryani,Biryani,149,Yes
+M00339,R0018,Fried Rice,Chinese,199,Yes
+M00340,R0010,Grilled Salad,Healthy,449,No
+M00341,R0055,Mutton Biryani,Biryani,249,No
+M00342,R0046,Cold Coffee,Cafe,119,No
+M00343,R0058,Chicken Biryani,Biryani,219,Yes
+M00344,R0082,Dal Tadka,North Indian,199,No
+M00345,R0016,Veg Burger,Burger,199,Yes
+M00346,R0079,Mutton Biryani,Biryani,169,Yes
+M00347,R0100,Pesarattu,South Indian,119,No
+M00348,R0039,Chicken Curry,North Indian,219,No
+M00349,R0040,Butter Naan,North Indian,499,No
+M00350,R0007,Masala Dosa,South Indian,299,No
+M00351,R0032,Spring Rolls,Chinese,499,Yes
+M00352,R0049,Mutton Biryani,Biryani,119,No
+M00353,R0095,Fruit Bowl,Healthy,349,No
+M00354,R0046,Sandwich,Cafe,399,Yes
+M00355,R0063,Loaded Fries,Burger,249,No
+M00356,R0012,Paneer Pizza,Pizza,349,Yes
+M00357,R0004,Fried Rice,Chinese,499,No
+M00358,R0001,Farmhouse Pizza,Pizza,449,No
+M00359,R0044,Hakka Noodles,Chinese,449,Yes
+M00360,R0035,Paneer Pizza,Pizza,399,No
+M00361,R0071,Garlic Bread,Pizza,279,Yes
+M00362,R0024,Sandwich,Cafe,349,Yes
+M00363,R0039,Chicken Curry,North Indian,499,Yes
+M00364,R0030,Chicken Roll,Fast Food,199,No
+M00365,R0036,Momos,Fast Food,449,Yes
+M00366,R0048,Spring Rolls,Chinese,199,Yes
+M00367,R0020,Paneer Pizza,Pizza,119,Yes
+M00368,R0034,Paneer Biryani,Biryani,299,No
+M00369,R0076,Veg Biryani,Biryani,169,Yes
+M00370,R0018,Hakka Noodles,Chinese,199,Yes
+M00371,R0075,Dal Tadka,North Indian,199,Yes
+M00372,R0057,Momos,Fast Food,399,No
+M00373,R0055,Chicken Biryani,Biryani,299,Yes
+M00374,R0007,Pesarattu,South Indian,299,Yes
+M00375,R0008,Quinoa Bowl,Healthy,449,No
+M00376,R0032,Hakka Noodles,Chinese,199,Yes
+M00377,R0075,Paneer Butter Masala,North Indian,219,Yes
+M00378,R0009,Pesarattu,South Indian,169,No
+M00379,R0062,Garlic Bread,Pizza,149,Yes
+M00380,R0002,Meals,South Indian,499,Yes
+M00381,R0071,Garlic Bread,Pizza,119,Yes
+M00382,R0079,Paneer Biryani,Biryani,399,No
+M00383,R0055,Veg Biryani,Biryani,149,No
+M00384,R0098,Ice Cream,Desserts,99,No
+M00385,R0083,Margherita Pizza,Pizza,149,No
+M00386,R0075,Butter Naan,North Indian,169,Yes
+M00387,R0048,Manchurian,Chinese,149,Yes
+M00388,R0002,Meals,South Indian,99,Yes
+M00389,R0024,Sandwich,Cafe,99,Yes
+M00390,R0065,Spring Rolls,Chinese,219,No
+M00391,R0090,Paneer Butter Masala,North Indian,399,No
+M00392,R0018,Fried Rice,Chinese,199,Yes
+M00393,R0013,Veg Burger,Burger,499,Yes
+M00394,R0004,Spring Rolls,Chinese,249,No
+M00395,R0005,Hakka Noodles,Chinese,219,Yes
+M00396,R0033,Pesarattu,South Indian,449,Yes
+M00397,R0003,Hakka Noodles,Chinese,249,No
+M00398,R0032,Fried Rice,Chinese,449,Yes
+M00399,R0017,Chicken Burger,Burger,149,No
+M00400,R0005,Hakka Noodles,Chinese,219,Yes
+M00401,R0076,Mutton Biryani,Biryani,149,Yes
+M00402,R0007,Pesarattu,South Indian,249,Yes
+M00403,R0084,Hakka Noodles, Fast Food ,119,Yes
+M00404,R0010,Quinoa Bowl,Healthy,499,Yes
+M00405,R0033,Pesarattu,South Indian,169,Yes
+M00406,R0074,Chicken Roll,Fast Food,169,Yes
+M00407,R0083,Farmhouse Pizza,Pizza,219,Yes
+M00408,R0067,Garlic Bread,Pizza,119,Yes
+M00409,R0021,Chicken Burger,Burger,449,No
+M00410,R0043,Paneer Biryani,Biryani,399,No
+M00411,R0043,Mutton Biryani,Biryani,169,No
+M00412,R0024,Cappuccino,Cafe,199,No
+M00413,R0079,Paneer Biryani,Biryani,249,Yes
+M00414,R0023,Veg Biryani,Biryani,349,No
+M00415,R0055,Mutton Biryani,Biryani,199,Yes
+M00416,R0096,Margherita Pizza,Pizza,449,No
+M00417,R0032,Spring Rolls,Chinese,499,No
+M00418,R0082,Chicken Curry,North Indian,399,Yes
+M00419,R0036,French Fries,Fast Food,149,No
+M00420,R0030,French Fries,Fast Food,249,Yes
+M00421,R0043,Mutton Biryani,Biryani,249,No
+M00422,R0048,Manchurian,Chinese,349,Yes
+M00423,R0035,Garlic Bread,Pizza,499,No
+M00424,R0021,Veg Burger,Burger,499,Yes
+M00425,R0082,Paneer Butter Masala,North Indian,349,No
+M00426,R0054,Cheesecake,Desserts,119,No
+M00427,R0061,Veg Burger,Burger,169,Yes
+M00428,R0052,Cheesecake,Desserts,149,No
+M00429,R0057,French Fries,Fast Food,499,No
+M00430,R0056,Dal Tadka,North Indian,399,Yes
+M00431,R0044,Fried Rice,Chinese,299,No
+M00432,R0017,Veg Burger,Burger,449,Yes
+M00433,R0020,Paneer Pizza,Pizza,169,No
+M00434,R0064,Grilled Salad,Healthy,199,Yes
+M00435,R0044,Spring Rolls,Chinese,119,Yes
+M00436,R0083,Garlic Bread,Pizza,399,No
+M00437,R0026,Veg Wrap,Fast Food,219,No
+M00438,R0028,French Fries,Fast Food,249,No
+M00439,R0065,Spring Rolls,Chinese,169,Yes
+M00440,R0053,Chicken Biryani,Biryani,249,Yes
+M00441,R0038,Ice Cream,Desserts,349,Yes
+M00442,R0079,Chicken Biryani,Biryani,249,Yes
+M00443,R0046,Sandwich,Cafe,399,Yes
+M00444,R0013,Loaded Fries,Burger,499,Yes
+M00445,R0089,Meals,South Indian,119,Yes
+M00446,R0032,Hakka Noodles,Chinese,279,Yes
+M00447,R0061,Chicken Burger,Burger,249,Yes
+M00448,R0061,Chicken Burger,Burger,499,Yes
+M00449,R0013,Veg Burger,Burger,299,No
+M00450,R0062,Margherita Pizza,Pizza,299,Yes
+M00451,R0050,French Fries,Fast Food,349,Yes
+M00452,R0016,Chicken Burger,Burger,119,No
+M00453,R0051,Idli Sambar,South Indian,349,No
+M00454,R0099,Garlic Bread,Pizza,249,Yes
+M00455,R0042,Manchurian,Chinese,149,Yes
+M00456,R0050,French Fries,Fast Food,219,No
+M00457,R0027,Farmhouse Pizza,Pizza,349,Yes
+M00458,R0059,Idli Sambar,South Indian,449,No
+M00459,R0002,Idli Sambar,South Indian,249,No
+M00460,R0065,Hakka Noodles,Chinese,399,Yes
+M00461,R0024,Cappuccino,Cafe,449,No
+M00462,R0092,Pesarattu,South Indian,349,No
+M00463,R0012,Garlic Bread,Pizza,279,Yes
+M00464,R0053,Mutton Biryani,Biryani,169,No
+M00465,R0029,Chicken Roll,Fast Food,99,Yes
+M00466,R0050,Chicken Roll,Fast Food,149,No
+M00467,R0099,Margherita Pizza,Pizza,119,No
+M00468,R0100,Idli Sambar,South Indian,349,No
+M00469,R0094,Chicken Biryani,Biryani,499,Yes
+M00470,R0025,Farmhouse Pizza,Pizza,169,No
+M00471,R0035,Farmhouse Pizza,Pizza,279,No
+M00472,R0062,Farmhouse Pizza,Pizza,399,No
+M00473,R0069,Margherita Pizza,Pizza,199,Yes
+M00474,R0073,Paneer Pizza,Pizza,119,Yes
+M00475,R0010,Fruit Bowl,Healthy,279,Yes
+M00476,R0005,Hakka Noodles,Chinese,199,Yes
+M00477,R0014,Fruit Bowl,Healthy,99,No
+M00478,R0075,Paneer Butter Masala,North Indian,499,Yes
+M00479,R0007,Pesarattu,South Indian,399,Yes
+M00480,R0005,Fried Rice,Chinese,299,No
+M00481,R0054,Chocolate Brownie,Desserts,249,Yes
+M00482,R0096,Margherita Pizza,Pizza,349,Yes
+M00483,R0032,Manchurian,Chinese,149,Yes
+M00484,R0099,Farmhouse Pizza,Pizza,199,No
+M00485,R0039,Dal Tadka,North Indian,149,Yes
+M00486,R0027,Paneer Pizza,Pizza,169,Yes
+M00487,R0055,Chicken Biryani,Biryani,449,No
+M00488,R0073,Margherita Pizza,Pizza,279,Yes
+M00489,R0027,Garlic Bread,Pizza,99,Yes
+M00490,R0042,Spring Rolls,Chinese,119,Yes
+M00491,R0064,Quinoa Bowl,Healthy,169,Yes
+M00492,R0091,Hakka Noodles,Chinese,349,No
+M00493,R0003,Fried Rice,Chinese,199,No
+M00494,R0086,Paneer Butter Masala,North Indian,149,Yes
+M00495,R0038,Chocolate Brownie,Desserts,119,Yes
+M00496,R0069,Garlic Bread,Pizza,399,No
+M00497,R0041,Idli Sambar,South Indian,279,Yes
+M00498,R0099,Farmhouse Pizza,Pizza,249,No
+M00499,R0066,Manchurian,Chinese,279,No
+M00500,R0038,Ice Cream,Desserts,169,Yes
